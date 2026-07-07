@@ -1,0 +1,20 @@
+my_fav_apps=["instagram","Zomato","spotify","youtube","swiggy"]
+print("Original list:",my_fav_apps)
+
+my_fav_apps.append("chatGPT")
+print("after append()",my_fav_apps)
+
+my_fav_apps.insert(1,'"watsapp")
+print("after insert()",my_fav_apps)
+
+my_fav_apps.remove("Zomato")
+print("after remove()",my_fav_apps)
+
+my_fav_apps.pop()
+print("after pop()",my_fav_apps)
+
+my_fav_apps.sort()
+print("Sorted list;",my_fav_apps)
+
+my_fav_apps.reverse()
+print("reversed list:",my_fav_apps)
